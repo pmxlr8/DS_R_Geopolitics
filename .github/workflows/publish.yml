@@ -3,9 +3,6 @@ name: Build and publish Hormuz Shock Tracker
 on:
   push:
     branches: [main]
-  schedule:
-    # Daily at 06:00 UTC. The war's moving fast; weekly is too stale.
-    - cron: "0 6 * * *"
   workflow_dispatch:
 
 # Required by actions/deploy-pages — deploys via GitHub's native Pages
